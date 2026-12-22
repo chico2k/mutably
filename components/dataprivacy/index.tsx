@@ -3,9 +3,9 @@ import React from "react";
 const DataPrivacyComponent = () => {
   return (
     <>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm  text-gray-400">
-        <h1 className="text-3xl mb-6">Datenschutz&shy;erkl&auml;rung</h1>
-        <h2 className="text-xl py-2 text-gray-900 font-bold">
+      <div className="max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8 text-sm text-gray-400">
+        <h1 className="text-3xl mb-6 text-gray-100">Datenschutz&shy;erkl&auml;rung</h1>
+        <h2 className="text-xl py-2 text-gray-100 font-bold">
           1. Datenschutz auf einen Blick
         </h2>
         <h3 className="text-lg font-semibold">Allgemeine Hinweise</h3>{" "}
@@ -79,7 +79,7 @@ const DataPrivacyComponent = () => {
           Detaillierte Informationen zu diesen Analyseprogrammen finden Sie in
           der folgenden Datenschutzerkl&auml;rung.
         </p>
-        <h2 className="text-xl py-2 text-gray-900 font-bold">2. Hosting</h2>
+        <h2 className="text-xl py-2 text-gray-100 font-bold">2. Hosting</h2>
         <h3 className="text-lg font-semibold">Externes Hosting</h3>{" "}
         <p className="mb-4">
           Diese Website wird bei einem externen Dienstleister gehostet (Hoster).
@@ -115,7 +115,7 @@ const DataPrivacyComponent = () => {
           <br />
           Walnut, CA 91789
         </p>
-        <h2 className="text-xl py-2 text-gray-900 font-bold">
+        <h2 className="text-xl py-2 text-gray-100 font-bold">
           3. Allgemeine Hinweise und Pflicht&shy;informationen
         </h2>
         <h3 className="text-lg font-semibold">Datenschutz</h3>{" "}
@@ -322,7 +322,7 @@ const DataPrivacyComponent = () => {
           jederzeit an uns wenden. Das Recht auf Einschr&auml;nkung der
           Verarbeitung besteht in folgenden F&auml;llen:
         </p>{" "}
-        <ul>
+        <ul className="mb-4 list-disc space-y-2 pl-5">
           {" "}
           <li>
             Wenn Sie die Richtigkeit Ihrer bei uns gespeicherten
@@ -362,7 +362,7 @@ const DataPrivacyComponent = () => {
           wichtigen &ouml;ffentlichen Interesses der Europ&auml;ischen Union
           oder eines Mitgliedstaats verarbeitet werden.
         </p>
-        <h2 className="text-xl py-2 text-gray-900 font-bold">
+        <h2 className="text-xl py-2 text-gray-100 font-bold">
           4. Datenerfassung auf dieser Website
         </h2>
         <h3 className="text-lg font-semibold">Cookies</h3>{" "}
@@ -423,7 +423,7 @@ const DataPrivacyComponent = () => {
           Datenschutzerkl&auml;rung gesondert informieren und ggf. eine
           Einwilligung abfragen.
         </p>
-        <h2 className="text-xl py-2 text-gray-900 font-bold">
+        <h2 className="text-xl py-2 text-gray-100 font-bold">
           5. Plugins und Tools
         </h2>
         <h3 className="text-lg font-semibold">Google Web Fonts</h3>{" "}
